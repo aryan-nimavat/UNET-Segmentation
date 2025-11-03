@@ -205,3 +205,10 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Data Folders
+data/
+raw-segmentation-data/
+segmentation-splits/
+best_unet.keras
+data.zip
